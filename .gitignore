@@ -1,0 +1,77 @@
+
+# ==========================================
+# ZONIC - Git Ignore
+# React + Vite + TypeScript + Node.js + Express
+# ==========================================
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+out/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Uploaded media
+uploads/
+server/uploads/
+client/uploads/
+
+# Temporary files
+tmp/
+temp/
+scratch/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Runtime files
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Testing and reports
+.nyc_output/
+playwright-report/
+test-results/
+
+# Vite cache
+.vite/
+
+# Backup and temporary files
+*.bak
+*.tmp
+*.swp
+*.swo

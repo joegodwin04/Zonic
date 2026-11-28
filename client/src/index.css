@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+/* ── Zonic Design System: Marquee + Lounge + Console ────────────────────────── */
+:root {
+  --font-sans: 'Geist', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-editorial: 'Fraunces', Georgia, serif;
+  --font-display: 'Geist', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Core Surfaces */
+  --bg-canvas: #0b0b0f;
+  --bg-surface: #121218;
+  --bg-surface-2: #181821;
+  --bg-surface-3: #20202c;
+
+  /* Hairline Borders */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-accent: rgba(232, 184, 75, 0.45);
+
+  /* Typography */
+  --text-primary: #f4f2ed;
+  --text-secondary: #9e9ca8;
+  --text-muted: #656370;
+
+  /* Marquee Amber Accent & Status */
+  --accent-primary: #e8b84b;
+  --accent-primary-hover: #f2c96b;
+  --accent-primary-fg: #0b0b0f;
+  --status-live: #e5484d;
+  --status-online: #30a46c;
+  --status-sync: #3e63dd;
+
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Typography utilities */
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fadeIn {
+  animation: fadeIn 0.18s ease-out;
+}
+
+/* Selection */
+::selection {
+  background-color: var(--accent-primary);
+  color: var(--accent-primary-fg);
+}
+
+/* Subtle surface utilities */
+.zonic-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.zonic-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.zonic-card:hover {
+  background-color: var(--bg-surface-2);
+  border-color: var(--border-strong);
+}
